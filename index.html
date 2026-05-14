@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Medinyl — Premium lead generation and appointment setting for serious businesses. Work with Abdul Rehman to build a predictable, scalable growth engine." />
+  <title>Medinyl — Lead Generation & Growth Partner</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="loading">
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <img src="logo.png" alt="Medinyl" />
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="logo.png" alt="Medinyl" />
+      </a>
+      <div class="nav-links">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#founder" class="nav-link">About</a>
+        <a href="#results" class="nav-link">Results</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <a href="#contact" class="nav-cta btn-primary">Book a Call</a>
+      <button class="nav-burger" id="menuToggle" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div id="menuOverlay" class="menu-overlay">
+    <div class="menu-overlay-inner">
+      <div class="menu-overlay-links">
+        <a href="#services" class="overlay-link" data-index="01">Services</a>
+        <a href="#process" class="overlay-link" data-index="02">Process</a>
+        <a href="#founder" class="overlay-link" data-index="03">About</a>
+        <a href="#results" class="overlay-link" data-index="04">Results</a>
+        <a href="#contact" class="overlay-link" data-index="05">Contact</a>
+      </div>
+      <div class="menu-overlay-footer">
+        <a href="#contact" class="btn-primary large">Book a Strategy Call</a>
+        <p class="menu-tagline">Your growth deserves a serious partner.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        <span>Premium Lead Generation Partner</span>
+      </div>
+      <h1 class="hero-headline reveal-up">
+        <span class="line">We Fill Your</span>
+        <span class="line gradient-text">Pipeline.</span>
+        <span class="line">You Close Deals.</span>
+      </h1>
+      <p class="hero-sub reveal-up">
+        Medinyl builds scalable, multi-channel acquisition systems that deliver qualified appointments — consistently, predictably, at scale.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#contact" class="btn-primary large">Book Your Strategy Call</a>
+        <a href="#process" class="btn-ghost">See How It Works</a>
+      </div>
+      <div class="hero-proof reveal-up">
+        <div class="proof-item">
+          <span class="proof-num">500+</span>
+          <span class="proof-label">Qualified Leads Delivered</span>
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <span class="proof-num">3×</span>
+          <span class="proof-label">Average Pipeline Growth</span>
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <span class="proof-num">97%</span>
+          <span class="proof-label">Client Retention Rate</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       MARQUEE STRIP
+  ══════════════════════════════════════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Lead Generation</span><span class="dot">·</span>
+      <span>Appointment Setting</span><span class="dot">·</span>
+      <span>Outreach Systems</span><span class="dot">·</span>
+      <span>Pipeline Growth</span><span class="dot">·</span>
+      <span>Multi-Channel Acquisition</span><span class="dot">·</span>
+      <span>Revenue Scaling</span><span class="dot">·</span>
+      <span>Lead Generation</span><span class="dot">·</span>
+      <span>Appointment Setting</span><span class="dot">·</span>
+      <span>Outreach Systems</span><span class="dot">·</span>
+      <span>Pipeline Growth</span><span class="dot">·</span>
+      <span>Multi-Channel Acquisition</span><span class="dot">·</span>
+      <span>Revenue Scaling</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SERVICES
+  ══════════════════════════════════════════════ -->
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">What We Do</span>
+        <h2 class="section-title reveal-up">
+          Every Service Built for<br /><em>One Outcome</em>
+        </h2>
+        <p class="section-sub reveal-up">We don't sell retainers. We build growth engines — and then hand you the wheel.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal-up" data-delay="0">
+          <div class="service-num">01</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.5"/><path d="M20 8v4M20 28v4M8 20h4M28 20h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-title">Lead Generation</h3>
+          <p class="service-desc">Precision-targeted outreach that puts your offer in front of the exact buyers who need it — no spray-and-pray.</p>
+          <div class="service-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up" data-delay="1">
+          <div class="service-num">02</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="8" y="12" width="24" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M14 12V10a6 6 0 0112 0v2" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="service-title">Appointment Setting</h3>
+          <p class="service-desc">Trained setters who qualify, nurture, and book high-intent meetings directly onto your calendar.</p>
+          <div class="service-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up" data-delay="2">
+          <div class="service-num">03</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M8 32L20 8l12 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 24h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-title">Outreach Systems</h3>
+          <p class="service-desc">Cold email, LinkedIn, and DM sequences built to convert — with copy, infrastructure, and deliverability handled.</p>
+          <div class="service-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up" data-delay="3">
+          <div class="service-num">04</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M8 28l8-8 6 6 10-14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="service-title">Pipeline Management</h3>
+          <p class="service-desc">CRM setup, lead nurturing flows, and follow-up systems so no opportunity slips through the cracks.</p>
+          <div class="service-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up" data-delay="4">
+          <div class="service-num">05</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="15" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/><circle cx="28" cy="14" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="28" cy="26" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M21 17l4-2M21 23l4 2" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="service-title">Multi-Channel Acquisition</h3>
+          <p class="service-desc">Coordinated campaigns across email, social, and paid — so your ideal client sees you everywhere that matters.</p>
+          <div class="service-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up" data-delay="5">
+          <div class="service-num">06</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 8v6M28 12l-4.5 4.5M32 20h-6M28 28l-4.5-4.5M20 32v-6M12 28l4.5-4.5M8 20h6M12 12l4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-title">Growth Strategy</h3>
+          <p class="service-desc">A bespoke acquisition blueprint built around your offer, market, and revenue goals — not a generic template.</p>
+          <div class="service-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PROCESS
+  ══════════════════════════════════════════════ -->
+  <section id="process" class="section process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">How It Works</span>
+        <h2 class="section-title reveal-up">
+          From Zero to<br /><em>Booked Pipeline</em>
+        </h2>
+        <p class="section-sub reveal-up">A systematic, repeatable process — engineered to deliver qualified appointments at scale.</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal-up" data-step="01">
+          <div class="step-connector"></div>
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Strategy &amp; Targeting</h3>
+            <p>We identify your ideal client profile, define your unique positioning, and build the targeting framework that makes every outreach effort count.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up" data-step="02">
+          <div class="step-connector"></div>
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Infrastructure Build</h3>
+            <p>Domains, inboxes, CRM, sequences, and tracking — all built and validated before a single message goes out. No shortcuts.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up" data-step="03">
+          <div class="step-connector"></div>
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Precision Outreach</h3>
+            <p>Personalised multi-touch sequences launched across your chosen channels — crafted to start real conversations, not collect spam reports.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up" data-step="04">
+          <div class="step-connector"></div>
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Qualification &amp; Setting</h3>
+            <p>Every reply is handled by trained setters who qualify intent, handle objections, and book only the right meetings on your calendar.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up" data-step="05">
+          <div class="step-connector"></div>
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3>Optimise &amp; Scale</h3>
+            <p>Weekly data reviews, A/B testing, and continuous refinement — so your pipeline grows month over month without additional effort from you.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       WHY MEDINYL
+  ══════════════════════════════════════════════ -->
+  <section id="why" class="section why">
+    <div class="container">
+      <div class="why-inner">
+        <div class="why-left reveal-left">
+          <span class="section-tag">Why Medinyl</span>
+          <h2 class="section-title">
+            Not an Agency.<br />A Growth<br /><em>Partner.</em>
+          </h2>
+          <p>Most agencies will hand you a spreadsheet and call it a pipeline. We build the entire acquisition engine — strategy, outreach, qualification, and booking — and stay accountable to your results, not just your retainer.</p>
+          <a href="#contact" class="btn-primary mt-40">Let's Build Your Engine</a>
+        </div>
+        <div class="why-right">
+          <div class="why-card reveal-right" data-delay="0">
+            <div class="why-card-icon">✦</div>
+            <h4>Results-First Contracts</h4>
+            <p>We structure engagements around outcomes, not hours. Your pipeline growth is the metric that matters.</p>
+          </div>
+          <div class="why-card reveal-right" data-delay="1">
+            <div class="why-card-icon">◈</div>
+            <h4>Deep Niche Research</h4>
+            <p>Every campaign is built on thorough ICP research — we speak your buyer's language before we ever send a message.</p>
+          </div>
+          <div class="why-card reveal-right" data-delay="2">
+            <div class="why-card-icon">⬡</div>
+            <h4>Done-For-You Execution</h4>
+            <p>We handle everything. You review results. No micromanagement, no tech headaches, no hiring stress.</p>
+          </div>
+          <div class="why-card reveal-right" data-delay="3">
+            <div class="why-card-icon">◎</div>
+            <h4>Founder-Led Attention</h4>
+            <p>Abdul personally oversees every engagement — you get senior-level thinking, not a junior account manager.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOUNDER / ABDUL REHMAN
+  ══════════════════════════════════════════════ -->
+  <section id="founder" class="section founder">
+    <div class="founder-bg-text">MEDINYL</div>
+    <div class="container">
+      <div class="founder-inner">
+        <div class="founder-image-wrap reveal-left">
+          <div class="founder-image-frame">
+            <img src="ceo.png" alt="Abdul Rehman — CEO, Medinyl" class="founder-img" />
+            <div class="founder-image-accent"></div>
+          </div>
+          <div class="founder-badge-float">
+            <span class="badge-dot"></span>
+            <span>Available for Strategy Calls</span>
+          </div>
+        </div>
+        <div class="founder-content reveal-right">
+          <span class="section-tag">Meet the Founder</span>
+          <h2 class="founder-name">Abdul Rehman</h2>
+          <p class="founder-title">CEO &amp; Lead Generation Strategist</p>
+          <div class="founder-divider"></div>
+          <p class="founder-bio">
+            Abdul built Medinyl with one obsession: helping serious businesses stop guessing and start growing. With years of hands-on experience in outbound acquisition, appointment setting, and pipeline architecture — he's helped businesses across industries move from inconsistent referrals to predictable, scalable lead flow.
+          </p>
+          <p class="founder-bio">
+            He doesn't believe in vanity metrics or activity theatre. Every engagement he oversees is measured by one thing: qualified conversations that turn into revenue.
+          </p>
+          <blockquote class="founder-quote">
+            "Most businesses have a great offer and a broken acquisition system. We fix the system — and the revenue follows."
+          </blockquote>
+          <div class="founder-stats">
+            <div class="f-stat">
+              <span class="f-stat-num">5+</span>
+              <span class="f-stat-label">Years in Growth</span>
+            </div>
+            <div class="f-stat">
+              <span class="f-stat-num">80+</span>
+              <span class="f-stat-label">Clients Scaled</span>
+            </div>
+            <div class="f-stat">
+              <span class="f-stat-num">$10M+</span>
+              <span class="f-stat-label">Pipeline Generated</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary mt-40">Work Directly With Abdul</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       RESULTS / IMPACT
+  ══════════════════════════════════════════════ -->
+  <section id="results" class="section results">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">The Impact</span>
+        <h2 class="section-title reveal-up">
+          What Changes When<br /><em>Your Pipeline Works</em>
+        </h2>
+      </div>
+      <div class="results-grid">
+        <div class="result-card large reveal-up" data-delay="0">
+          <div class="result-icon">📈</div>
+          <h3>Predictable Revenue</h3>
+          <p>Stop relying on referrals and random inbound. Build a system that fills your calendar week after week — regardless of what else is happening in the market.</p>
+        </div>
+        <div class="result-card reveal-up" data-delay="1">
+          <div class="result-icon">🎯</div>
+          <h3>Higher Quality Meetings</h3>
+          <p>Qualified, pre-sold prospects — not time-wasters. Every call is worth your time.</p>
+        </div>
+        <div class="result-card reveal-up" data-delay="2">
+          <div class="result-icon">⚡</div>
+          <h3>Faster Sales Cycles</h3>
+          <p>Prospects arrive warmed up. They understand your offer before the first call even begins.</p>
+        </div>
+        <div class="result-card reveal-up" data-delay="3">
+          <div class="result-icon">🔁</div>
+          <h3>Scalable Without You</h3>
+          <p>The system runs while you focus on closing and delivering. Growth without burnout.</p>
+        </div>
+        <div class="result-card reveal-up" data-delay="4">
+          <div class="result-icon">📊</div>
+          <h3>Full Visibility</h3>
+          <p>Real-time dashboards, weekly reports, and transparent metrics — you always know what's working and why.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════════════════════ -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Client Stories</span>
+        <h2 class="section-title reveal-up">Words From the<br /><em>People We've Grown</em></h2>
+      </div>
+      <div class="testimonials-track-wrap">
+        <div class="testimonials-track">
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Within 6 weeks of working with Medinyl, we had more qualified calls than we'd had in the previous quarter. Abdul and his team are sharp, professional, and genuinely results-driven."</p>
+            <div class="t-author">
+              <div class="t-avatar">JM</div>
+              <div>
+                <p class="t-name">James Mitchell</p>
+                <p class="t-role">Founder, B2B SaaS Company</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"We were stuck on referrals and word of mouth. Medinyl built us a real outbound engine — and our pipeline is now 3x what it was. Highly recommend."</p>
+            <div class="t-author">
+              <div class="t-avatar">SK</div>
+              <div>
+                <p class="t-name">Sarah Kline</p>
+                <p class="t-role">CEO, Digital Agency</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"What I appreciated most was Abdul's direct involvement. He wasn't just selling — he was strategising. The results backed it up. Our close rate jumped significantly."</p>
+            <div class="t-author">
+              <div class="t-avatar">RP</div>
+              <div>
+                <p class="t-name">Rajan Patel</p>
+                <p class="t-role">Managing Director, Consultancy</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Every week we get a proper report, every month we review the numbers. The transparency is rare in this industry. Medinyl feels like an extension of our own team."</p>
+            <div class="t-author">
+              <div class="t-avatar">LC</div>
+              <div>
+                <p class="t-name">Laura Chen</p>
+                <p class="t-role">VP Sales, Tech Scale-Up</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       MIDPAGE CTA
+  ══════════════════════════════════════════════ -->
+  <section class="section mid-cta">
+    <div class="container">
+      <div class="mid-cta-inner reveal-up">
+        <div class="cta-orb"></div>
+        <span class="section-tag">Ready to Grow?</span>
+        <h2>Your Pipeline Won't<br />Build Itself.</h2>
+        <p>Book a no-obligation strategy call with Abdul. In 30 minutes, you'll have a clear picture of what's holding your growth back — and exactly how to fix it.</p>
+        <a href="#contact" class="btn-primary large">Book Your Strategy Call →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════════════ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-left reveal-left">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Let's Build Your<br /><em>Growth Engine</em></h2>
+          <p>Fill in the form and Abdul will personally review your business. Expect a response within 24 hours.</p>
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <span class="detail-icon">✉</span>
+              <span>hello@medinyl.com</span>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-icon">◎</span>
+              <span>Response within 24 hours</span>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-icon">★</span>
+              <span>Reviewed personally by Abdul</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right reveal-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-field">
+                <label>Full Name</label>
+                <input type="text" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-field">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label>Company / Business</label>
+              <input type="text" name="company" placeholder="Your company name" />
+            </div>
+            <div class="form-field">
+              <label>Monthly Revenue (approx.)</label>
+              <select name="revenue">
+                <option value="" disabled selected>Select a range</option>
+                <option>Under $10k/mo</option>
+                <option>$10k – $50k/mo</option>
+                <option>$50k – $200k/mo</option>
+                <option>$200k+/mo</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>What's your biggest growth challenge?</label>
+              <textarea name="message" rows="4" placeholder="Tell us where you're stuck..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary large full-width">
+              <span class="btn-text">Send My Inquiry →</span>
+              <span class="btn-loading">Sending...</span>
+            </button>
+            <p class="form-note">No spam. No cold calls. Just a real conversation about your growth.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="logo.png" alt="Medinyl" class="footer-logo" />
+          <p class="footer-tagline">Precision lead generation for serious businesses.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#founder">About</a>
+          <a href="#results">Results</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-cta">
+          <a href="#contact" class="btn-primary">Book a Call</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Medinyl. All rights reserved.</p>
+        <p>Built for growth. Led by Abdul Rehman.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
